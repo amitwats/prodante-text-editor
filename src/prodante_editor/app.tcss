@@ -1,0 +1,165 @@
+/* ProDante-Text Editor stylesheet */
+
+/* ---------------------------------------------------------------- menu bar */
+#menu-bar {
+    dock: top;
+    height: 1;
+    background: $panel;
+}
+.menu-title, #sidebar-toggle {
+    width: auto;
+}
+#sidebar-toggle:hover,
+.menu-title:hover,
+.menu-title.-active {
+    background: $accent;
+    color: $text;
+}
+#menu-app-title {
+    width: 1fr;
+    content-align: right middle;
+    padding-right: 1;
+    text-style: bold;
+    color: $text-accent;
+}
+
+/* ------------------------------------------------------------ main layout */
+#main {
+    height: 1fr;
+}
+#sidebar {
+    width: 32;
+    border-right: vkey $panel-lighten-2;
+}
+#sidebar-title {
+    width: 100%;
+    background: $panel;
+    color: $text-muted;
+    text-style: bold;
+}
+#file-tree {
+    height: 1fr;
+    background: $surface;
+}
+#editor-area {
+    width: 1fr;
+}
+#tabs {
+    height: 1fr;
+}
+#tabs TabPane {
+    padding: 0;
+}
+CodeEditor {
+    height: 1fr;
+    border: none;
+    padding: 0;
+}
+#welcome {
+    height: 1fr;
+    content-align: center middle;
+    text-align: center;
+    color: $text-muted;
+}
+#status-bar {
+    height: 1;
+    padding: 0 1;
+    background: $primary-background;
+    color: $text;
+}
+
+/* -------------------------------------------------------------- find bar */
+#find-bar {
+    height: auto;
+    background: $panel;
+    padding: 0 1;
+    border-top: hkey $panel-lighten-2;
+}
+#find-bar Horizontal {
+    height: 1;
+}
+#find-bar Input {
+    width: 1fr;
+}
+#find-bar Button {
+    min-width: 5;
+    margin-left: 1;
+}
+#find-bar Checkbox {
+    margin-left: 1;
+}
+#find-status {
+    width: 14;
+    margin-left: 1;
+    color: $text-muted;
+}
+#replace-row {
+    margin-top: 0;
+}
+
+/* -------------------------------------------------------- drop-down menus */
+MenuScreen {
+    background: transparent;
+}
+#menu-dropdown {
+    width: auto;
+    height: auto;
+    max-height: 20;
+    border: round $accent;
+    background: $panel;
+    padding: 0;
+}
+
+/* --------------------------------------------------------------- dialogs */
+ConfirmScreen, OpenFolderScreen, SaveAsScreen, FindInFilesScreen {
+    align: center middle;
+}
+.dialog {
+    width: 72;
+    height: auto;
+    max-height: 90%;
+    border: thick $accent;
+    background: $surface;
+    padding: 1 2;
+}
+.dialog-large {
+    width: 90%;
+    height: 85%;
+}
+.dialog-title {
+    width: 100%;
+    text-style: bold;
+    margin-bottom: 1;
+}
+.dialog-message {
+    width: 100%;
+}
+.dialog-toolbar {
+    height: auto;
+}
+.dialog-toolbar Input {
+    width: 1fr;
+}
+.dialog-error {
+    color: $error;
+    padding: 0 1;
+}
+.dialog-buttons {
+    height: auto;
+    align-horizontal: right;
+    margin-top: 1;
+}
+.dialog-buttons Button {
+    margin-left: 1;
+}
+#folder-tree {
+    height: 1fr;
+    border: round $panel-lighten-2;
+}
+#fif-status {
+    margin: 1 0 0 0;
+    color: $text-muted;
+}
+#fif-results {
+    height: 1fr;
+}

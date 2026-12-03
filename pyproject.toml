@@ -1,0 +1,31 @@
+[project]
+name = "prodante-editor"
+version = "0.1.0"
+description = "ProDante-Text Editor: a terminal code editor built with Textual"
+readme = "README.md"
+authors = [
+    { name = "amitwats", email = "amitwats@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "textual[syntax]>=8.2.8",
+    "tree-sitter-hcl>=1.2.0",
+]
+
+[project.scripts]
+prodante-editor = "prodante_editor:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
